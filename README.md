@@ -27,7 +27,7 @@ Stores booking information such as event ID, attendee ID, tickets booked, total 
 ## ERD
 
 - ERD Tool: DrawSQL
-- ERD Link: [Add your public DrawSQL link here]
+- ERD Link: [https://drawsql.app/teams/murad-hasan/diagrams/eventhive]
 
 ## Viva Video
 
