@@ -31,4 +31,4 @@ Stores booking information such as event ID, attendee ID, tickets booked, total 
 
 ## Viva Video
 
-- Viva Video Link: [Add your YouTube or Google Drive link here]
+- Viva Video Link: [https://drive.google.com/drive/folders/13oVcpmw8O5oyxdV_khm47tP71OkPNxRH?usp=drive_link]
